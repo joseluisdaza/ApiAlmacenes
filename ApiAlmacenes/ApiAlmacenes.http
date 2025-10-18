@@ -1,0 +1,6 @@
+@ApiAlmacenes_HostAddress = http://localhost:5296
+
+GET {{ApiAlmacenes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
